@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#607AFB"/>
+      <stop offset="100%" style="stop-color:#4338CA"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="730" cy="60" r="80" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="460" r="95" fill="#ffffff" opacity="0.08"/>
+
+
+  <text x="64" y="92" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="42" font-weight="700" fill="#ffffff">多元工具箱</text>
+  <text x="64" y="124" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="500" fill="#ffffff" opacity="0.95">免费在线工具集合 · 共 77 个在线工具，全部在浏览器本地运行</text>
+
+  <!-- 工具分类面板示意 -->
+  <rect x="64" y="152" width="672" height="298" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+  <path d="M80 152H720A16 16 0 0 1 736 168V192H64V168A16 16 0 0 1 80 152Z" fill="#f1f5f9"/>
+  <circle cx="88" cy="172" r="5" fill="#fb7185"/>
+  <circle cx="106" cy="172" r="5" fill="#fbbf24"/>
+  <circle cx="124" cy="172" r="5" fill="#34d399"/>
+  <text x="150" y="177" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">全部工具 · 文本 / 图片 / 数据 / 媒体 / 其它</text>
+
+  <!-- 文本工具卡片 -->
+  <rect x="90" y="210" width="204" height="174" rx="10" fill="#eef2ff" stroke="#dfe5ff"/>
+  <rect x="106" y="226" width="30" height="30" rx="8" fill="#607AFB"/>
+  <rect x="114" y="234" width="14" height="14" rx="3" fill="#ffffff"/>
+  <text x="148" y="247" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#1e293b">文本工具</text>
+  <text x="274" y="246" text-anchor="end" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#607AFB">19 个</text>
+  <rect x="106" y="272" width="172" height="8" rx="4" fill="#c7d2fe"/>
+  <rect x="106" y="290" width="142" height="8" rx="4" fill="#dbe2ff"/>
+  <rect x="106" y="308" width="158" height="8" rx="4" fill="#dbe2ff"/>
+  <rect x="106" y="326" width="118" height="8" rx="4" fill="#dbe2ff"/>
+  <text x="106" y="362" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#475671">在线翻译 · 代码高亮 · JSON 格式化</text>
+
+  <!-- 图片工具卡片 -->
+  <rect x="306" y="210" width="204" height="174" rx="10" fill="#eef7fb" stroke="#dcecf5"/>
+  <rect x="322" y="226" width="30" height="30" rx="8" fill="#0a7bcc"/>
+  <rect x="330" y="234" width="14" height="14" rx="3" fill="#ffffff"/>
+  <text x="364" y="247" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#1e293b">图片工具</text>
+  <text x="490" y="246" text-anchor="end" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#0a7bcc">21 个</text>
+  <rect x="322" y="272" width="172" height="8" rx="4" fill="#bae6fd"/>
+  <rect x="322" y="290" width="146" height="8" rx="4" fill="#d9f0fc"/>
+  <rect x="322" y="308" width="160" height="8" rx="4" fill="#d9f0fc"/>
+  <rect x="322" y="326" width="112" height="8" rx="4" fill="#d9f0fc"/>
+  <text x="322" y="362" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#475671">OCR 识别 · 图片压缩 · 二维码生成</text>
+
+  <!-- 数据 / 媒体 / 其它工具卡片 -->
+  <rect x="522" y="210" width="188" height="52" rx="10" fill="#f7fbfd" stroke="#e2e8f0"/>
+  <text x="540" y="233" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#1e293b">数据工具</text>
+  <text x="540" y="251" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10" fill="#64748b">时间戳 · 哈希 · 思维导图 · 图表</text>
+
+  <rect x="522" y="272" width="188" height="52" rx="10" fill="#f7fbfd" stroke="#e2e8f0"/>
+  <text x="540" y="295" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#1e293b">媒体工具</text>
+  <text x="540" y="313" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10" fill="#64748b">PDF转PPT · 视频转GIF · 音频剪切</text>
+
+  <rect x="522" y="334" width="188" height="50" rx="10" fill="#f7fbfd" stroke="#e2e8f0"/>
+  <text x="540" y="356" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#1e293b">其它工具</text>
+  <text x="540" y="374" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10" fill="#64748b">密码生成 · 提示词 · 简历生成</text>
+
+  <!-- 功能词（取自站点） -->
+  <rect x="84" y="398" width="96" height="24" rx="12" fill="#eef2ff"/>
+  <text x="132" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#4338ca">纯前端实现</text>
+  <rect x="190" y="398" width="96" height="24" rx="12" fill="#eef2ff"/>
+  <text x="238" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#4338ca">数据安全</text>
+  <rect x="296" y="398" width="96" height="24" rx="12" fill="#e0e7ff"/>
+  <text x="344" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#3730a3">无需注册</text>
+  <rect x="402" y="398" width="206" height="24" rx="12" fill="#e0e7ff"/>
+  <text x="505" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#3730a3">OCR · 翻译 · PDF转PPT · 提示词</text>
+</svg>

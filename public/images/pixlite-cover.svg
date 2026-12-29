@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#76c8ff"/>
+      <stop offset="100%" style="stop-color:#0a7bcc"/>
+    </linearGradient>
+    <linearGradient id="pic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#98c1d9"/>
+      <stop offset="100%" style="stop-color:#5fb4e4"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="730" cy="60" r="80" fill="#ffffff" opacity="0.14"/>
+  <circle cx="60" cy="460" r="95" fill="#ffffff" opacity="0.10"/>
+
+
+  <text x="64" y="92" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="42" font-weight="700" fill="#ffffff">轻图Pixlite</text>
+  <text x="64" y="124" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="500" fill="#ffffff" opacity="0.95">批量版 Squoosh · 免费在线图片压缩与格式转换工具</text>
+
+  <!-- 批量压缩界面示意 -->
+  <rect x="64" y="152" width="672" height="298" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+  <path d="M80 152H720A16 16 0 0 1 736 168V192H64V168A16 16 0 0 1 80 152Z" fill="#f1f5f9"/>
+  <circle cx="88" cy="172" r="5" fill="#fb7185"/>
+  <circle cx="106" cy="172" r="5" fill="#fbbf24"/>
+  <circle cx="124" cy="172" r="5" fill="#34d399"/>
+  <text x="150" y="177" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">浏览器本地处理 · 一次导入整组图片，统一压缩与格式转换</text>
+
+  <!-- 左侧原始图片 -->
+  <rect x="90" y="210" width="242" height="174" rx="10" fill="#f7fbfd" stroke="#dcecf5"/>
+  <rect x="108" y="228" width="96" height="72" rx="6" fill="url(#pic)"/>
+  <circle cx="142" cy="252" r="10" fill="#ffffff" opacity="0.7"/>
+  <path d="M116 292L146 262L166 280L182 266L196 280V294H116Z" fill="#ffffff" opacity="0.7"/>
+  <rect x="216" y="230" width="100" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="216" y="248" width="76" height="8" rx="4" fill="#e2e8f0"/>
+  <text x="108" y="328" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#293241">RAW</text>
+  <text x="108" y="354" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#142630">24.8 MEGABYTES</text>
+  <rect x="108" y="366" width="60" height="6" rx="3" fill="#dcecf5"/>
+
+  <!-- 中间转换箭头 -->
+  <circle cx="400" cy="297" r="26" fill="#eef7fb"/>
+  <path d="M388 297H412M405 290L412 297L405 304" stroke="#0a7bcc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- 右侧优化结果 -->
+  <rect x="468" y="210" width="242" height="174" rx="10" fill="#f7fbfd" stroke="#dcecf5"/>
+  <rect x="486" y="228" width="96" height="72" rx="6" fill="url(#pic)"/>
+  <circle cx="520" cy="252" r="10" fill="#ffffff" opacity="0.7"/>
+  <path d="M494 292L524 262L544 280L560 266L574 280V294H494Z" fill="#ffffff" opacity="0.7"/>
+  <rect x="594" y="230" width="100" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="594" y="248" width="76" height="8" rx="4" fill="#e2e8f0"/>
+  <text x="486" y="328" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#0a7bcc">OPTIMIZED</text>
+  <text x="486" y="354" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#142630">−78%</text>
+  <rect x="486" y="366" width="14" height="6" rx="3" fill="#0a7bcc"/>
+
+  <!-- 功能词（取自站点） -->
+  <rect x="84" y="398" width="96" height="24" rx="12" fill="#eef7fb"/>
+  <text x="132" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#0a7bcc">简单易用</text>
+  <rect x="190" y="398" width="96" height="24" rx="12" fill="#eef7fb"/>
+  <text x="238" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#0a7bcc">本地安全</text>
+  <rect x="296" y="398" width="96" height="24" rx="12" fill="#e0f2fe"/>
+  <text x="344" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#0369a1">开源透明</text>
+  <rect x="402" y="398" width="212" height="24" rx="12" fill="#e0f2fe"/>
+  <text x="508" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#0369a1">JPEG · PNG · WebP · AVIF</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3A868"/>
+      <stop offset="100%" style="stop-color:#A76B3C"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="730" cy="60" r="80" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="460" r="95" fill="#ffffff" opacity="0.08"/>
+
+
+  <text x="64" y="92" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="42" font-weight="700" fill="#ffffff">刀模图生成器</text>
+  <text x="64" y="124" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="500" fill="#ffffff" opacity="0.95">纸箱纸盒刀模图与包装展开图在线生成 · 实时 2D / 3D 折叠预览</text>
+
+  <!-- 工作台示意 -->
+  <rect x="64" y="152" width="672" height="298" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+  <path d="M80 152H720A16 16 0 0 1 736 168V192H64V168A16 16 0 0 1 80 152Z" fill="#f1f5f9"/>
+  <circle cx="88" cy="172" r="5" fill="#fb7185"/>
+  <circle cx="106" cy="172" r="5" fill="#fbbf24"/>
+  <circle cx="124" cy="172" r="5" fill="#34d399"/>
+  <text x="150" y="177" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">参数化生成 · 尺寸在浏览器本地计算 · 免费使用、无需安装</text>
+
+  <!-- 左侧 2D 刀模展开图 -->
+  <rect x="90" y="210" width="252" height="174" rx="10" fill="#fdfaf6" stroke="#eadccb"/>
+  <g transform="translate(122 234)">
+    <rect x="42" y="0" width="56" height="36" fill="#F9C98A" stroke="#4F2E16" stroke-width="1.5"/>
+    <rect x="0" y="36" width="42" height="68" fill="#FFDDA8" stroke="#4F2E16" stroke-width="1.5"/>
+    <rect x="42" y="36" width="56" height="68" fill="#F6D2A0" stroke="#4F2E16" stroke-width="1.5"/>
+    <rect x="98" y="36" width="42" height="68" fill="#FFDDA8" stroke="#4F2E16" stroke-width="1.5"/>
+    <rect x="140" y="36" width="42" height="68" fill="#F9C98A" stroke="#4F2E16" stroke-width="1.5"/>
+    <rect x="42" y="104" width="56" height="36" fill="#DDA866" stroke="#4F2E16" stroke-width="1.5"/>
+    <line x1="42" y1="36" x2="42" y2="104" stroke="#4F2E16" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="98" y1="36" x2="98" y2="104" stroke="#4F2E16" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="140" y1="36" x2="140" y2="104" stroke="#4F2E16" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="42" y1="104" x2="98" y2="104" stroke="#4F2E16" stroke-width="1.2" stroke-dasharray="4 3"/>
+  </g>
+  <text x="216" y="368" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#4F2E16">2D 刀模展开图</text>
+
+  <!-- 中间箭头 -->
+  <circle cx="400" cy="297" r="26" fill="#fdf2e6"/>
+  <path d="M388 297H412M405 290L412 297L405 304" stroke="#A76B3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- 右侧 3D 纸盒预览 -->
+  <rect x="458" y="210" width="252" height="174" rx="10" fill="#fdfaf6" stroke="#eadccb"/>
+  <g transform="translate(544 238)">
+    <path d="M0 32L52 0L104 32L52 64Z" fill="#FFDDA8" stroke="#4F2E16" stroke-width="1.5"/>
+    <path d="M0 32V100L52 132V64Z" fill="#BC7C46" stroke="#4F2E16" stroke-width="1.5"/>
+    <path d="M52 64V132L104 100V32Z" fill="#DDA866" stroke="#4F2E16" stroke-width="1.5"/>
+  </g>
+  <text x="584" y="368" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#4F2E16">3D 折叠预览</text>
+
+  <!-- 导出格式（取自站点 description） -->
+  <rect x="84" y="398" width="80" height="24" rx="12" fill="#fdf2e6"/>
+  <text x="124" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#9A5B28">SVG</text>
+  <rect x="174" y="398" width="80" height="24" rx="12" fill="#fdf2e6"/>
+  <text x="214" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#9A5B28">DXF</text>
+  <rect x="264" y="398" width="80" height="24" rx="12" fill="#fdf2e6"/>
+  <text x="304" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#9A5B28">PDF</text>
+  <rect x="354" y="398" width="80" height="24" rx="12" fill="#fdf2e6"/>
+  <text x="394" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#9A5B28">AI</text>
+  <rect x="444" y="398" width="170" height="24" rx="12" fill="#f7e7d4"/>
+  <text x="529" y="414" text-anchor="middle" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#8C4E20">免费使用 · 无需安装</text>
+</svg>
